@@ -6,7 +6,7 @@ Operational flow:
   admin verifies/rejects -> points awarded/revoked -> badges/leaderboard updated ->
   dashboards and analytics reflect status.
 
-3) BACKEND STRUCTURE AND KEY MODULES
+3) BACKEND STRUCTURE AND KEY MODULES.
 ------------------------------------
 Backend root:
 - `backend/cctrs-backend`
