@@ -15,7 +15,7 @@ CCTRS is a full-stack platform for tracking eco-friendly user activities, collec
 - Deployment: Vercel (frontend), Clever Cloud (backend)
 
 ## 3. Runtime Topology
-- Frontend app runs on Vite local dev server (default 5173) and calls backend through Axios base URL config.
+- Frontend app runs on Vite local dev server (default 5173) and calls backend through Axios base URL config..
 - Backend exposes REST APIs, authenticates using JWT Bearer tokens, supports OAuth2 login callback flow, and persists to PostgreSQL.
 - Scheduled backend task runs daily for archival workflow (implementation currently no-op at repository layer).
 
