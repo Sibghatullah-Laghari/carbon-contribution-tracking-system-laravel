@@ -1,5 +1,5 @@
 #!/bin/bash
-# Start the application
+# Start the application:
 cd "D:\SDA Project\carbon-contribution-tracking-system\backend\cctrs-backend"
 java -jar target/backend-0.0.1-SNAPSHOT.jar &
 sleep 10
